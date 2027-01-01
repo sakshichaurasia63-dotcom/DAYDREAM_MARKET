@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your bag | Daydream Market</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="logo" href="INDEX.HTML">Daydream Market</a>
+    <a class="cart" href="INDEX.HTML">← Continue shopping</a>
+  </header>
+
+  <main class="checkout">
+    <h1>Your happy little bag</h1>
+
+    <div class="checkout-layout">
+      <form class="checkout-form" action="#">
+        <h2>Delivery details</h2>
+
+        <label for="customer-name">Full name</label>
+        <input id="customer-name" name="name" type="text" required>
+
+        <label for="customer-email">Email address</label>
+        <input id="customer-email" name="email" type="email" required>
+
+        <label for="customer-address">Street address</label>
+        <input id="customer-address" name="address" type="text" required>
+
+        <div class="checkout-row">
+          <div>
+            <label for="customer-city">City</label>
+            <input id="customer-city" name="city" type="text" required>
+          </div>
+
+          <div>
+            <label for="customer-postcode">Postal code</label>
+            <input id="customer-postcode" name="postcode" type="text" required>
+          </div>
+        </div>
+<label for="delivery-date">Preferred delivery date</label>
+<input
+  id="delivery-date"
+  name="delivery-date"
+  type="date"
+  required
+>
+
+<label for="gift-note">Gift note (optional)</label>
+<textarea
+  id="gift-note"
+  name="gift-note"
+  rows="3"
+  placeholder="Write a little message..."
+></textarea> 
+<fieldset class="payment-options">
+  <legend>Payment method</legend>
+
+  <label>
+    <input type="radio" name="payment" value="cash-on-delivery" checked>
+    Cash on delivery
+  </label>
+
+  <label>
+    <input type="radio" name="payment" value="pay-at-pickup">
+    Pay at pickup
+  </label>
+
+  <p>For this college project, payment is arranged when the order is confirmed.</p>
+</fieldset>
+
+        <button type="submit">Place order</button>
+      </form>
+
+      <aside class="order-summary">
+        <h2>Order summary</h2>
+
+        <p>Cloud Nine Mini Tote <strong>₹280</strong></p>
+        <p>Good Morning Mug <strong>₹180</strong></p>
+        <hr>
+        <p class="order-total">Total <strong>₹460</strong></p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="INDEX.HTML">Daydream Market</a>
+    <small>College project · © 2025 Daydream Market</small>
+  </footer>
+
+</body>
+</html>

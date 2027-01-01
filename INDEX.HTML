@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daydream Market</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="announcement">
+    A little treat for your day · Free delivery on orders over ₹299
+  </div>
+
+  <header class="topbar">
+    <a class="logo" href="INDEX.HTML">Daydream Market</a>
+    <nav aria-label="Main navigation">
+      <a href="#categories">Categories</a>
+      <a href="#trending">Trending</a>
+      <a href="#about">Our story</a>
+    </nav>
+
+    <form class="search" action="#trending">
+      <label class="sr-only" for="search">Search products</label>
+      <input id="search" type="search" placeholder="Search for something lovely">
+      <button type="submit">Search</button>
+    </form>
+
+    <a class="cart" href="Checkout.HTML">♡ Bag</a>
+  </header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">✿ Your everyday happy place</p>
+
+      <h1>
+        Little things.<br>
+        <em>Lovely finds.</em>
+      </h1>
+
+      <p class="intro">
+        Thoughtful little finds for you, your home, and your people.
+      </p>
+
+      <a class="button" href="#trending">Explore the edit →</a>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="shopping-bag">
+        <span>♡</span>
+        <small>the happy<br>little shop</small>
+      </div>
+      <span class="flower">✿</span>
+    </div>
+  </section>
+  <section class="categories" id="categories">
+  <div class="section-heading">
+    <p class="eyebrow">A little something for everyone</p>
+    <h2>Shop by mood</h2>
+  </div>
+
+  <div class="category-grid">
+    <a class="category-card home-card" href="#trending">
+      <span class="category-icon" aria-hidden="true">🏡</span>
+      <strong>Home &amp; living</strong>
+      <small>Make yourself at home</small>
+    </a>
+
+    <a class="category-card style-card" href="#trending">
+      <span class="category-icon" aria-hidden="true">👜</span>
+      <strong>Style &amp; accessories</strong>
+      <small>Little details, big feeling</small>
+    </a>
+
+    <a class="category-card care-card" href="#trending">
+      <span class="category-icon" aria-hidden="true">🧴</span>
+      <strong>Self care</strong>
+      <small>A moment just for you</small>
+    </a>
+
+    <a class="category-card gifts-card" href="#trending">
+      <span class="category-icon" aria-hidden="true">🎁</span>
+      <strong>Gifts &amp; good things</strong>
+      <small>Make someone's day</small>
+    </a>
+  </div>
+</section>
+<section class="trending" id="trending">
+  <div class="section-heading">
+    <p class="eyebrow">The things everyone's smiling about</p>
+    <h2>Trending right now ✦</h2>
+  </div>
+
+  <div class="product-grid">
+    <article class="product-card">
+      <a class="product-picture lamp-picture" href="PRODUCT-LAMP.HTML">
+        <img src="images/lamp.jpg" alt="Black table lamp with a round glowing bulb">
+      </a>
+      <p class="product-category">HOME &amp; LIVING</p>
+      <h3>Little Glow Table Lamp</h3>
+      <p class="product-price">₹320</p>
+      <a class="add-link" href="PRODUCT-LAMP.HTML">View item →</a>
+    </article>
+
+    <article class="product-card">
+      <a class="product-picture tote-picture" href="PRODUCT.HTML">
+        <img src="images/tote.jpg" alt="Quilted black bag with a gold chain strap">
+      </a>
+      <p class="product-category">STYLE &amp; ACCESSORIES</p>
+      <h3>Cloud Nine Mini Tote</h3>
+      <p class="product-price">₹280</p>
+      <a class="add-link" href="PRODUCT.HTML">View item →</a>
+    </article>
+
+    <article class="product-card">
+      <a class="product-picture care-picture" href="PRODUCT-GIFT-SET.HTML"> 
+        <img src="images/self%20care.jpg" alt="Set of skincare bottles and jars">
+      </a>
+      <p class="product-category">SELF CARE</p>
+      <h3>Sunday Reset Gift Set</h3>
+      <p class="product-price">₹240</p>
+      <a class="add-link" href="PRODUCT-GIFT-SET.HTML">View item →</a>
+    </article>
+
+    <article class="product-card">
+      <a class="product-picture mug-picture" href="PRODUCT-MUG.HTML">
+        <img src="images/mug.jpg" alt="White speckled ceramic mug on a wooden table">
+      </a>
+      <p class="product-category">HOME &amp; LIVING</p>
+      <h3>Good Morning Mug</h3>
+      <p class="product-price">₹180</p>
+      <a class="add-link" href="PRODUCT-MUG.HTML">View item →</a>
+
+    </article>
+    
+  </div>
+</section>
+<section class="about" id="about">
+  <div class="about-mark" aria-hidden="true">✿</div>
+
+  <div class="about-copy">
+    <p class="eyebrow">A note from our little team</p>
+    <h2>Good things should feel good to find.</h2>
+    <p>
+      We collect useful, thoughtful things that bring a little extra joy
+      to everyday life. Thanks for visiting our little shop.
+    </p>
+  </div>
+</section> 
+<section class="newsletter">
+  <div>
+    <p class="eyebrow">A note now and then</p>
+    <h2>Good mail, good mood.</h2>
+    <p>New finds and tiny joys for your inbox.</p>
+  </div>
+
+  <form class="newsletter-form" action="#">
+    <label class="sr-only" for="email">Your email address</label>
+    <input
+      id="email"
+      type="email"
+      placeholder="Your email address"
+      required
+    >
+    <button type="submit">Sign me up →</button>
+  </form>
+</section>
+</main>
+<footer class="site-footer">
+  <a class="logo" href="INDEX.HTML">Daydream Market</a>
+
+  <p>Little things. Lovely finds. A college project made with care.</p>
+
+  <nav aria-label="Footer navigation">
+    <a href="#categories">Shop</a>
+    <a href="#about">Our story</a>
+    <a href="Checkout.HTML">Bag</a>
+  </nav>
+
+  <small>© 2025 Daydream Market</small>
+</footer>
+</body>
+</html>
